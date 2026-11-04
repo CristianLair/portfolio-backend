@@ -1,63 +1,84 @@
-export default function Skills() {
-    return (
-      <section id="skills" className="mt-20 space-y-8">
-  
-        <h2 className="text-3xl font-semibold">Skills</h2>
-  
-        <div className="grid md:grid-cols-2 gap-8">
-  
-          <div>
-            <h3 className="text-xl font-medium mb-3">Backend</h3>
-            <ul className="list-disc pl-5   space-y-1">
-              <li>Node.js</li>
-              <li>Go (APIs para microservicios)</li>
-              <li>PHP</li>
-              <li>REST APIs</li>
-              <li>Microservicios</li>
-            </ul>
-          </div>
-  
-     
-          <div>
-            <h3 className="text-xl font-medium mb-3">Bases de Datos</h3>
-            <ul className="list-disc pl-5   space-y-1">
-              <li>MongoDB</li>
-              <li>Optimización de consultas e indexación</li>
-            </ul>
-          </div>
-  
+import SectionHeading from "@/components/SectionHeading"
 
-          <div>
-            <h3 className="text-xl font-medium mb-3">Infraestructura</h3>
-            <ul className="list-disc pl-5   space-y-1">
-              <li>Docker</li>
-              <li>Kubernetes</li>
-              <li>Google Cloud Platform (GCP)</li>
-              <li>Jenkins (CI/CD)</li>
-            </ul>
+const groups = [
+  {
+    title: "Backend",
+    accent: "bg-accent",
+    items: ["Go (Golang)", "Node.js", "Python", "PHP", "APIs REST", "Microservicios"],
+  },
+  {
+    title: "IA aplicada al desarrollo",
+    accent: "bg-accent-2",
+    items: [
+      "OpenAI Codex",
+      "MCP (Model Context Protocol)",
+      "AI Agents",
+      "AI-Assisted Development",
+      "Revisión y validación de código generado por IA",
+    ],
+  },
+  {
+    title: "Bases de Datos",
+    accent: "bg-accent-3",
+    items: ["MongoDB", "PostgreSQL", "Optimización de consultas e indexación"],
+  },
+  {
+    title: "Mensajería e Integraciones",
+    accent: "bg-accent",
+    items: ["RabbitMQ", "SFTP", "Integraciones bancarias"],
+  },
+  {
+    title: "Infraestructura y DevOps",
+    accent: "bg-accent-2",
+    items: ["Docker", "Kubernetes", "Google Cloud Platform (GCP)", "Jenkins (CI/CD)"],
+  },
+  {
+    title: "Seguridad y Autenticación",
+    accent: "bg-accent-3",
+    items: ["JWT", "OAuth 2.0", "Cifrado PGP"],
+  },
+  {
+    title: "Herramientas",
+    accent: "bg-accent",
+    items: ["Git", "Git Diff", "Terminal"],
+  },
+]
+
+export default function Skills() {
+  return (
+    <section id="skills" className="mt-24">
+      <SectionHeading
+        eyebrow="Stack"
+        title="Tecnologías"
+        description="Herramientas y tecnologías con las que trabajo día a día en sistemas productivos."
+      />
+
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {groups.map(group => (
+          <div
+            key={group.title}
+            className="rounded-2xl border border-border bg-card/60 p-5 transition-colors hover:border-accent/40"
+          >
+            <div className="flex items-center gap-2.5">
+              <span className={`h-2 w-2 rounded-full ${group.accent}`} />
+              <h3 className="text-sm font-semibold text-foreground">
+                {group.title}
+              </h3>
+            </div>
+
+            <div className="mt-4 flex flex-wrap gap-2">
+              {group.items.map(item => (
+                <span
+                  key={item}
+                  className="rounded-md border border-border bg-background/60 px-2 py-1 text-xs leading-5 text-muted"
+                >
+                  {item}
+                </span>
+              ))}
+            </div>
           </div>
-  
- 
-          <div>
-            <h3 className="text-xl font-medium mb-3">Arquitectura</h3>
-            <ul className="list-disc pl-5   space-y-1">
-            <li>Arquitectura Hexagonal</li>
-            <li>Domain Driven Design (DDD)</li>
-            <li>Diseño de APIs REST</li>
-            <li>Arquitectura basada en microservicios</li>
-            </ul>
-          </div>
- 
-          <div>
-            <h3 className="text-xl font-medium mb-3">Autenticación y Seguridad</h3>
-            <ul className="list-disc pl-5   space-y-1">
-              <li>JWT</li>
-              <li>OAuth</li>
-            </ul>
-          </div>
-  
-        </div>
-  
-      </section>
-    )
-  }
+        ))}
+      </div>
+    </section>
+  )
+}

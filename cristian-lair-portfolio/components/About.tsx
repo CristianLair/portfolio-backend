@@ -1,41 +1,69 @@
+import SectionHeading from "@/components/SectionHeading"
+
+const facts = [
+  { label: "Ubicación", value: "Argentina · Remoto" },
+  { label: "Experiencia", value: "+4 años en backend" },
+  { label: "Foco", value: "Fintech y microservicios" },
+  { label: "IA aplicada", value: "Codex · MCP · AI Agents" },
+]
+
 export default function About() {
-    return (
-      <section id="about" className="mt-20 space-y-6">
-  
-        <h2 className="text-2xl  font-semibold">Sobre mí</h2>
-  
-        <p className="  max-w-2xl">
-          Soy desarrollador backend con más de 3 años de experiencia
-          construyendo sistemas financieros y microservicios en entornos
-          productivos utilizando Node.js.
-        </p>
-  
-        <p className="  max-w-2xl">
-          He trabajado en el desarrollo de APIs, integraciones bancarias,
-          procesamiento de archivos financieros y construcción de
-          backoffices utilizados por áreas de negocio y Business Intelligence.
-        </p>
-  
-        <p className="  max-w-2xl">
-          Trabajo con arquitecturas basadas en microservicios aplicando
-          principios de Arquitectura Hexagonal y Domain Driven Design (DDD),
-          priorizando sistemas mantenibles, escalables y orientados al dominio.
-        </p>
-  
-        <p className="  max-w-2xl">
-          Además participo como mentor técnico acompañando desarrolladores
-          en formación en la construcción de proyectos fullstack,
-          ayudando a resolver problemas de arquitectura, lógica de negocio
-          y buenas prácticas de desarrollo.
-        </p>
-  
-        <ul className="list-disc pl-5   space-y-2">
-          <li>+3 años desarrollando backend en sistemas fintech</li>
-          <li>Arquitectura Hexagonal y Domain Driven Design</li>
-          <li>Microservicios con Node.js desplegados en GCP</li>
-          <li>Integraciones bancarias y procesamiento de archivos financieros</li>
-        </ul>
-  
-      </section>
-    )
-  }
+  return (
+    <section id="about" className="mt-24">
+      <SectionHeading
+        eyebrow="Perfil"
+        title="Sobre mí"
+        description="Ingeniería backend orientada a sistemas mantenibles, integraciones críticas y entregas en producción."
+      />
+
+      <div className="grid gap-8 lg:grid-cols-[1.6fr_1fr]">
+
+        <div className="space-y-4 text-sm leading-7 text-muted">
+          <p>
+            Soy Senior Software Engineer / Backend Developer con más de 4 años
+            de experiencia en desarrollo de software, diseño y mantenimiento de
+            microservicios en entornos productivos.
+          </p>
+
+          <p>
+            Trabajo con Node.js, Go y Python en arquitecturas distribuidas,
+            APIs REST e integraciones de sistemas en entornos fintech y
+            corporativos.
+          </p>
+
+          <p>
+            Actualmente me desempeño como Senior Software Engineer en Accenture,
+            asignado externamente a Mercado Libre, participando en el desarrollo
+            y mantenimiento de microservicios mediante herramientas de
+            inteligencia artificial como Codex, MCP y agentes especializados.
+          </p>
+
+          <p>
+            Tengo experiencia en planificación y supervisión de implementaciones
+            asistidas por IA, revisión técnica de código generado, validación de
+            cambios, ejecución de pruebas y coordinación de despliegues en
+            distintos entornos hasta producción.
+          </p>
+        </div>
+
+        <div className="rounded-2xl border border-border bg-card/60 p-6 backdrop-blur-sm">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+            En resumen
+          </p>
+
+          <dl className="mt-5 space-y-4">
+            {facts.map(fact => (
+              <div key={fact.label}>
+                <dt className="text-xs text-muted">{fact.label}</dt>
+                <dd className="mt-0.5 text-sm font-medium text-foreground">
+                  {fact.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+      </div>
+    </section>
+  )
+}
