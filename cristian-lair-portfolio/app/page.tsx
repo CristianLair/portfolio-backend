@@ -6,7 +6,7 @@ import Skills from "@/components/Skills"
 import Education from "@/components/Education"
 import Contact from "@/components/Contact"
 
-const heroTags = ["Go", "Node.js", "Python", "Microservicios", "IA aplicada"]
+const heroTags = ["Go", "Node.js", "Python", "Microservicios", "AI-Assisted Engineering"]
 
 const stats = [
   { value: "+4 años", label: "Experiencia backend" },

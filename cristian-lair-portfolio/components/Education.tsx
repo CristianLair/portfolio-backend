@@ -17,12 +17,12 @@ const education = [
     period: "",
   },
   {
-    title: "Argentina Programa — Se Programar",
+    title: "Se Programar",
     institution: "Argentina Programa",
     period: "",
   },
   {
-    title: "FreeCodeCamp — JavaScript",
+    title: "JavaScript",
     institution: "FreeCodeCamp",
     period: "",
   },

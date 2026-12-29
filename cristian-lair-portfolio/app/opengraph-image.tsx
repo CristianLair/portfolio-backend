@@ -93,7 +93,7 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", gap: 14 }}>
-          {["Go", "Node.js", "Python", "Microservicios", "IA aplicada"].map(tag => (
+          {["Go", "Node.js", "Python", "Microservicios", "AI-Assisted Engineering"].map(tag => (
             <div
               key={tag}
               style={{

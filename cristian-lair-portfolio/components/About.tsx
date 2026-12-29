@@ -44,6 +44,12 @@ export default function About() {
             cambios, ejecución de pruebas y coordinación de despliegues en
             distintos entornos hasta producción.
           </p>
+
+          <p>
+            También cuento con experiencia en diseño de soluciones técnicas,
+            resolución de incidentes, integración continua y trabajo colaborativo
+            en equipos de desarrollo.
+          </p>
         </div>
 
         <div className="rounded-2xl border border-border bg-card/60 p-6 backdrop-blur-sm">

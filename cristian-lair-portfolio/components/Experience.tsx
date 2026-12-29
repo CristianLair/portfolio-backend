@@ -11,6 +11,7 @@ const accenture = [
   "Ejecución y seguimiento de pruebas técnicas para verificar el correcto funcionamiento de las implementaciones.",
   "Coordinación, aprobación y ejecución de despliegues en diferentes entornos: DEV, TEST, UAT y PRODUCCIÓN.",
   "Seguimiento de los despliegues y validación de resultados en cada entorno hasta su puesta en producción.",
+  "Desarrollo en un agente financiero con IA que brinda información general y detallada de gastos, tanto generales como por usuario. Acompañé su desarrollo desde TEST hasta PRODUCCIÓN.",
 ]
 
 const accentureTech = ["Python", "Go", "Codex", "MCP", "AI Agents", "Git", "Microservicios"]
@@ -26,11 +27,19 @@ const ligo = [
   "Realización de code reviews con el equipo para garantizar buenas prácticas y calidad.",
   "Identificación de riesgos técnicos y bloqueos durante la planificación.",
   "Resolución de incidentes en producción en entorno financiero.",
-  "Implementación e integración de SFTP bancario con BBVA utilizando cifrado PGP, incluyendo validación estructural de archivos financieros, automatización de envíos, procesamiento de respuestas mediante jobs programados y manejo de estados transaccionales en producción.",
+  "Implementación e integración de SFTP bancario con BBVA utilizando cifrado PGP, en entornos de desarrollo y producción, incluyendo validación estructural de archivos financieros, automatización de envíos y procesamiento de respuestas mediante jobs programados, y manejo de estados transaccionales en producción.",
   "Desarrollo de funcionalidades de backoffice para generación de reportes utilizados por el área de Business Intelligence (BI), optimizando consultas en MongoDB mediante indexación y permitiendo exportación estructurada a formato Excel.",
 ]
 
 const ligoTech = ["Node.js", "PHP", "RabbitMQ", "MongoDB", "JWT", "OAuth 2.0", "PGP", "Jenkins"]
+
+const nft = [
+  "Desarrollo de marketplace NFT con integración de wallets como MetaMask para interacción con contratos inteligentes y sistema automático de comisiones para creadores.",
+  "Diseño e implementación de APIs backend en Node.js.",
+  "Implementación de autorización con JWT y gestión de roles.",
+]
+
+const nftTech = ["Node.js", "JWT", "MetaMask", "Smart Contracts"]
 
 type JobProps = {
   role: string
@@ -114,6 +123,14 @@ export default function Experience() {
           period="Ago 2022 – Sep 2026"
           items={ligo}
           tech={ligoTech}
+        />
+
+        <Job
+          role="Backend Developer"
+          company="Proyecto Marketplace NFT"
+          period="Junio 2022"
+          items={nft}
+          tech={nftTech}
         />
       </div>
     </section>
